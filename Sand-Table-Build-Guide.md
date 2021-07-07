@@ -1,3 +1,6 @@
+# Main Mechanical Section
+![Sand Table Version 6 Mechanical Section](https://live.staticflickr.com/65535/51297120199_271fde03d9_m.jpg)
+
 # Building the Top Arms
 
 # Attaching the Motors to the Housing
