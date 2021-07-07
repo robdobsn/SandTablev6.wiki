@@ -15,13 +15,18 @@ Each of the larger pieces needs to have the mounting holes countersunk initially
 The frame pieces can be 3D-printed but they need to be quite structurally strong to hold the motors so I would suggest getting them laser-cut if you can. Both .dxf files for laser cutting and 3D-printing files are available.
 [2d pic of frame]
 
-The motors should be attached to the frame with one facing upwards and one facing down. In order to attach them, I took 2 of the bolts out of each motor housing and replaced them with longer ones, that fit through the motor, motor spacing, and acrylic piece. I found that 60mm M3 bolts worked best for this. The motor spacings should be placed on top of the motors so that they are both the same height when attached to the frame:
+The motors should be attached to the frame with one facing upwards and one facing down. In order to attach them, I took 2 of the bolts out of each motor housing and replaced them with longer ones, that fit through the motor, motor spacing, and acrylic piece. I found that 60mm M3 bolts worked best for this. 
+[pics of bolt fastenings]
+
+The motor spacings should be placed on top of the motors so that they are both the same height when attached to the frame:
 ![Sand Table Frame with Motors](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameMotors.PNG)
 ![Sand Table Motors with Full Frame](https://github.com/robdobsn/SandTablev6/blob/main/SandTableMotorsFullFrame.PNG)
 
 The frame should be attached so that both the magnetic sensors are on the same side.
 
 # Attaching Frame and Arm
+To attach the frame and arm sections together, pass the long rod of the lower arm through the centre hole of the frame:
+![Sand Table Frame with Arms Attached](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameWithArms.PNG)
 
 # Fixing Mechanical Section to the Base
 
