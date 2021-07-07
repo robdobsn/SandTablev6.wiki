@@ -1,5 +1,5 @@
 # Main Mechanical Section
-![Sand Table Version 6 Mechanical Section](https://photos.app.goo.gl/nhDuTARNW9MW5L1J9)
+![Sand Table Version 6 Mechanical Section](https://github.com/robdobsn/SandTablev6/blob/main/SandbotV6.PNG?raw=true)
 
 # Assembly - Elbow Joint
 Assembly begins with the lower arm. Sandwich the elbox joint:
