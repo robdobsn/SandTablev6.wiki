@@ -1,5 +1,5 @@
-# Main Parts
-* 3D Printer capable of building parts 14cm long and 10cm high
+# Main Parts (for 400mm arm reach)
+* 3D Printer capable of building parts 14cm long and 10cm high 
 * 2x Frame Plates and 2x Shaft Bearing Plates
   * These are preferably laser-cut as they need to be strong, however it is possible to 3D-print them.
   * Laser-cut acrylic plates can also be purchased from: 
@@ -9,7 +9,9 @@
   * Design is optimised for motors sized 42x42mm
 * 4x 3M 25mm bolts with 5.5mm nuts
 * 4x 3M 60mm bolts with nuts
-* 
+* 3x 6mm GT2 belts
+  * 2x 158mm length
+  * 1x 280mm length
 
 # Sand Table Housing
 ## Required:
