@@ -8,7 +8,7 @@ Assembly begins with the lower arm. Sandwich the elbow joint:
 # Attaching the Motors to the Frame
 The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces to each of the two larger ones as shown below:
 ![Sand Table Frame](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrame.PNG)
-The red shape is where the T-shaped magnetic sensor board will be attached.
+The red shape is where the T-shaped magnetic sensor board will be attached. Note that both the frame sections 
 
 Each of the larger pieces needs to have the mounting holes countersunk initially - I used 12mm M3 bolts for this. Some thread-lock might be used on these nuts if the construction is to be permanent.
 
