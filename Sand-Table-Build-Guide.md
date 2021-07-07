@@ -1,7 +1,7 @@
 # Main Mechanical Section
-![Sand Table Version 6 Mechanical Section](https://live.staticflickr.com/65535/51297120199_271fde03d9_m.jpg)
+![Sand Table Version 6 Mechanical Section](https://flic.kr/p/2m9X9ET)
 
-# Building the Top Arms
+# Assembly - Elbow Joint
 
 # Attaching the Motors to the Housing
 
