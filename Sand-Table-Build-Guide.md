@@ -5,9 +5,15 @@
 Assembly begins with the lower arm. Sandwich the elbow joint:
 ![Sand Table Elbow Joint}()
 
-# Attaching the Motors to the Housing
+# Attaching the Motors to the Frame
+The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces to each of the two larger ones as shown below:
+[pic]
+Each of the larger pieces needs to have the mounting holes countersunk initially - I used 12mm M3 bolts for this. Some thread-lock might be used on these nuts if the construction is to be permanent.
 
-# Attaching Arms to the Motor Housing
+The frame pieces can be 3D-printed but they need to be quite structurally strong to hold the motors so I would suggest getting them laser-cut if you can. Both .dxf files for laser cutting and 3D-printing files are available.
+[2d pic of frame]
+
+# Attaching Frame and Arm
 
 # Fixing Mechanical Section to the Base
 
