@@ -2,6 +2,8 @@
 ![Sand Table Version 6 Mechanical Section](https://photos.app.goo.gl/nhDuTARNW9MW5L1J9)
 
 # Assembly - Elbow Joint
+Assembly begins with the lower arm. Sandwich the elbox joint:
+
 
 # Attaching the Motors to the Housing
 
