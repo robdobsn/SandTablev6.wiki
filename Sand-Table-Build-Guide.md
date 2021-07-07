@@ -15,6 +15,9 @@ Each of the larger pieces needs to have the mounting holes countersunk initially
 The frame pieces can be 3D-printed but they need to be quite structurally strong to hold the motors so I would suggest getting them laser-cut if you can. Both .dxf files for laser cutting and 3D-printing files are available.
 [2d pic of frame]
 
+The motors should be attached to the frame with one facing upwards and one facing down. The motor spacings should be placed on top of the motors so that they are both the same height when attached to the frame:
+![Sand Table Frame with Motors](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameMotors.PNG)
+
 # Attaching Frame and Arm
 
 # Fixing Mechanical Section to the Base
