@@ -7,7 +7,9 @@
   * Example parts use 6702-RZ bearings
 * 2x 34mm tall stepper motors
   * Design is optimised for motors sized 42x42mm
-* 2x 3M 25mm bolts with 5.5mm nuts
+* 4x 3M 25mm bolts with 5.5mm nuts
+* 4x 3M 60mm bolts with nuts
+* 
 
 # Sand Table Housing
 ## Required:
