@@ -12,6 +12,7 @@
 * 3x 6mm GT2 belts
   * 2x 158mm length
   * 1x 280mm length
+* 2x GT2 pulleys (20 teeth)
 
 # Sand Table Housing
 ## Required:
