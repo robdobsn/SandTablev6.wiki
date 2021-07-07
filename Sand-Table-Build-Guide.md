@@ -28,6 +28,9 @@ The frame should be attached so that both the magnetic sensors are on the same s
 To attach the frame and arm sections together, pass the long rod of the lower arm through the centre hole of the frame:
 ![Sand Table Frame with Arms Attached](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameWithArms.PNG)
 
+Then, fix the two sections together by first adding the lower drive pulley, and then the lower locking piece:
+![Sand Table Frame with Arms Fixed](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameWithArmsFixed.PNG)
+
 # Fixing Mechanical Section to the Base
 
 # Building Sand Compartment
