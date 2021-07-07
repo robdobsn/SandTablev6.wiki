@@ -29,7 +29,8 @@ To attach the frame and arm sections together, pass the long rod of the lower ar
 ![Sand Table Frame with Arms Attached](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameWithArms.PNG)
 
 Then, fix the two sections together by first adding the lower drive pulley, and then the lower locking piece:
-![Sand Table Frame with Arms Fixed](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameWithArmsFixed.PNG)
+![Sand Table Frame with Arms Fixed](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameWithArmsFixed-Edited.png)
+Both pieces have ridged interior holes to slot into the ridges on the bottom section of the lower arm. The holes on the locking piece should fit with the hole through the lower arm, and a bolt (M2, 25mm) should be put through this to secure the parts.
 
 # Fixing Mechanical Section to the Base
 
