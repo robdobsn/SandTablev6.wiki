@@ -1,5 +1,5 @@
 # Main Mechanical Section
-![Sand Table Version 6 Mechanical Section](https://flic.kr/p/2m9Ty6k)
+![Sand Table Version 6 Mechanical Section](https://photos.app.goo.gl/nhDuTARNW9MW5L1J9)
 
 # Assembly - Elbow Joint
 
