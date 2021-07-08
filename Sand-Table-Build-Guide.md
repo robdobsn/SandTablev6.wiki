@@ -34,6 +34,7 @@ Once the shoulder cog is added, I would suggest putting on the 320mm belt. It sh
 [pic]
 
 Below the cog, add the thin pulley spacer. This is to stop the long pulley and the one attached to the motor from conflicting with each other.
+Finally, add one of the smaller 158mm belts to the bottom of the shoulder cog.
 
 The completed mechanism should look like this:
 [pic]
