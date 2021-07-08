@@ -2,13 +2,19 @@
 ![Sand Table Version 6 Mechanical Section](https://github.com/robdobsn/SandTablev6/blob/main/SandbotV6.PNG?raw=true)
 
 # Assembly - Elbow Joint
-Assembly begins with the lower arm. Sandwich the elbow joint:
-![Sand Table Elbow Joint}()
+Assembly begins with the lower arm. Sandwich the elbow cog:
+![Sand Table Elbow Cog}(https://github.com/robdobsn/SandTablev6/blob/main/elbowpulley.jpg)
+between the lower arm:
+![Sand Table Lower Arm](https://github.com/robdobsn/SandTablev6/blob/main/lowerarm.jpg)
+and the lower arm bracket:
+![Sand Table Lower Arm Bracket](https://github.com/robdobsn/SandTablev6/blob/main/lowerarmbracket.jpg)
+
+15x21x4mm bearings should be placed in spaces in the top of the lower arm, and the bottom of the lower arm bracket. Secure the lower arm bracket to the lower arm using 2x 25mm M3 bolts, and fix with 5.5mm nuts.
 
 # Attaching the Motors to the Frame
 The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces to each of the two larger ones as shown below:
 ![Sand Table Frame](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrame.PNG)
-The red shape is where the T-shaped magnetic sensor board will be attached. Note that both all the frame sections are identical, so it doesn't matter which side you attach the smaller piece to - but when assembling both the smaller pieces should be on the inside of the mechanism.
+The T-shaped magnetic sensor board, shown by the red shape, should also be attached on the same side as the smaller frame piece. Ensure that the magnetic sensor on the back of the board fits through the square hole in the large board, otherwise the sandbot may not sense its position effectively. Note that both all the frame sections are identical, so it doesn't matter which side you attach the smaller piece to - but when assembling both the smaller pieces should be on the inside of the mechanism.
 
 Each of the larger pieces needs to have the mounting holes countersunk initially - I used 12mm M3 bolts for this. Some thread-lock might be used on these nuts if the construction is to be permanent.
 
