@@ -3,6 +3,7 @@
 
 # Assembly - Elbow Joint
 Assembly begins with the lower arm. Sandwich the elbow cog:
+<img src="https://github.com/robdobsn/SandTablev6/blob/main/elbowpulley.jpg" alt="Sand Table Elbow Cog" width="250"/>
 ![Sand Table Elbow Cog](https://github.com/robdobsn/SandTablev6/blob/main/elbowpulley.jpg)
 between the lower arm:
 ![Sand Table Lower Arm](https://github.com/robdobsn/SandTablev6/blob/main/lowerarm.jpg)
