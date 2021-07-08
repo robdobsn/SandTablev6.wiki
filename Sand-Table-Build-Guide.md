@@ -20,7 +20,7 @@ Add the upper arm locking piece to secure the upper arm mechanism in place. To d
 Make sure that the locking piece causes the bearings to be squeezed together somewhat. If this isn’t the case it may be necessary to add some packing to the locking piece to ensure that the whole elbow joint is reasonably tight and that the arms can move freely but without any side-to-side sloppiness in the joint.
 
 The finished elbow joint should look like this:
-![Sand Table Elbow Mechanism](https://github.com/robdobsn/SandTablev6/blob/main/upperarmmechanism-edited.jpg)
+![Sand Table Elbow Mechanism](https://github.com/robdobsn/SandTablev6/blob/main/upperarmmechanism-edited2.jpg)
 
 # Assembly - Shoulder Joint
 First, add the large shoulder cog:
