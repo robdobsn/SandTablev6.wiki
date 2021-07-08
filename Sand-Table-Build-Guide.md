@@ -2,13 +2,24 @@
 ![Sand Table Version 6 Mechanical Section](https://github.com/robdobsn/SandTablev6/blob/main/SandbotV6.PNG?raw=true)
 
 # Assembly - Elbow Joint
-Assembly begins with the lower arm. Sandwich the elbow cog between the lower arm and the lower arm bracket:
+Assembly begins with the lower arm. Place the upper arm through the hole in the lower arm:
+
+Then, adding to the lower arm, sandwich the elbow cog between the lower arm and the lower arm bracket:
 
 <img src="https://github.com/robdobsn/SandTablev6/blob/main/elbowpulley.jpg" alt="Sand Table Elbow Cog" height="250"/>
 <img src="https://github.com/robdobsn/SandTablev6/blob/main/lowerarm.jpg" alt="Sand Table Lower Arm" height="250"/>
 <img src="https://github.com/robdobsn/SandTablev6/blob/main/lowerarmbracket.jpg" alt="Sand Table Lower Arm Bracket" height="250"/>
 
-15x21x4mm bearings should be placed in spaces in the top of the lower arm, and the bottom of the lower arm bracket. Secure the lower arm bracket to the lower arm using 2x 25mm M3 bolts, and fix with 5.5mm nuts.
+A 5mm spacer will probably be required between the elbow cog and the lower arm bracket, so the cog doesn't fall down and touch the bracket which could cause issues with the belt movement later on.
+
+15x21x4mm bearings should be placed in spaces in the top of the lower arm, and the bottom of the lower arm bracket. Secure the lower arm bracket to the lower arm using 2x 25mm M3 bolts, and secure with nuts.
+
+Add the lower arm locking piece to secure the upper arm mechanism in place. To do this I used an M1.8 25mm cap head bolt and M1.8 nut. Thread-lock shouldn’t be needed and it is best to leave loose for now in any case as adjustment may be necessary.
+
+Make sure that the locking piece causes the bearings to be squeezed together somewhat. If this isn’t the case it may be necessary to add some packing to the locking piece to ensure that the whole elbow joint is reasonably tight and that the lower arm can move freely but without any side-to-side sloppiness in the joint.
+
+The finished elbow joint should look like this:
+![Sand Table Elbow Mechanism](https://github.com/robdobsn/SandTablev6/blob/main/upperarmmechanism-edited.jpg)
 
 # Attaching the Motors to the Frame
 The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces to each of the two larger ones as shown below:
