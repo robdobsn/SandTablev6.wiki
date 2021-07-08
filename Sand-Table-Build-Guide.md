@@ -3,12 +3,14 @@
 
 # Assembly - Elbow Joint
 Assembly begins with the lower arm. Sandwich the elbow cog:
+
 <img src="https://github.com/robdobsn/SandTablev6/blob/main/elbowpulley.jpg" alt="Sand Table Elbow Cog" width="250"/>
-![Sand Table Elbow Cog](https://github.com/robdobsn/SandTablev6/blob/main/elbowpulley.jpg)
 between the lower arm:
-![Sand Table Lower Arm](https://github.com/robdobsn/SandTablev6/blob/main/lowerarm.jpg)
+
+<img src="https://github.com/robdobsn/SandTablev6/blob/main/lowerarm.jpg" alt="Sand Table Lower Arm" width="250"/>
 and the lower arm bracket:
-![Sand Table Lower Arm Bracket](https://github.com/robdobsn/SandTablev6/blob/main/lowerarmbracket.jpg)
+
+<img src="https://github.com/robdobsn/SandTablev6/blob/main/lowerarmbracket.jpg" alt="Sand Table Lower Arm Bracket" width="250"/>
 
 15x21x4mm bearings should be placed in spaces in the top of the lower arm, and the bottom of the lower arm bracket. Secure the lower arm bracket to the lower arm using 2x 25mm M3 bolts, and fix with 5.5mm nuts.
 
