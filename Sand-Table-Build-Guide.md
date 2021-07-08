@@ -30,6 +30,14 @@ The shoulder cog should have both a bearing AND a magnet fitted into the bottom.
 
 The magnets used are 5x5x1.2mm Neodymium magnets, which can be purchased [here](https://www.first4magnets.com/rectangular-c35/5-x-5-x-1-2mm-thick-n50-neodymium-magnet-0-4kg-pull-gold-plated-p3560#ps_0_3666|ps_1_2232) from first4magnets.com. The magnet strength is calibrated with the sensors on the sensor boards, so if you use a different magnet strength you may also have to replace the magnetic sensors with ones that have a different sensitivity.
 
+Once the shoulder cog is added, I would suggest putting on the 320mm belt. It should sit on the elbow cog and the top of the shoulder cog, with each side running inside the arms of the lower arm bracket:
+[pic]
+
+Below the cog, add the thin pulley spacer. This is to stop the long pulley and the one attached to the motor from conflicting with each other.
+
+The completed mechanism should look like this:
+[pic]
+
 # Attaching the Motors to the Frame
 The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces to each of the two larger ones as shown below:
 ![Sand Table Frame](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrame.PNG)
