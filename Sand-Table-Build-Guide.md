@@ -28,7 +28,7 @@ First, add the large shoulder cog:
 
 The shoulder cog should have both a bearing AND a magnet fitted into the bottom. The magnet should fit into a small rectangular gap in the inside of the cog. It is designed to be pushed in from the inside, and it should not drop out of the bottom of the cog when it is flipped upside down.
 
-The magnets used are 5x5x1.2mm Neodymium magnets, which can be purchased [here](https://www.first4magnets.com/rectangular-c35/5-x-5-x-1-2mm-thick-n50-neodymium-magnet-0-4kg-pull-gold-plated-p3560#ps_0_3666|ps_1_2232) from first4magnets.com. The magnet strength is 
+The magnets used are 5x5x1.2mm Neodymium magnets, which can be purchased [here](https://www.first4magnets.com/rectangular-c35/5-x-5-x-1-2mm-thick-n50-neodymium-magnet-0-4kg-pull-gold-plated-p3560#ps_0_3666|ps_1_2232) from first4magnets.com. The magnet strength is calibrated with the sensors on the sensor boards, so if you use a different magnet strength you may also have to replace the magnetic sensors with ones that have a different sensitivity.
 
 # Attaching the Motors to the Frame
 The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces to each of the two larger ones as shown below:
