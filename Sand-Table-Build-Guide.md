@@ -6,7 +6,7 @@ Assembly begins with the lower arm. Place the upper arm through the hole in the 
 
 ![Sand Table Arms Combined](https://github.com/robdobsn/SandTablev6/blob/main/combinedarms.jpg)
 
-Then, adding the elbow cog and the lower arm bracket to the elbow joint:
+Then, add the elbow cog and the lower arm bracket to the elbow joint:
 
 <img src="https://github.com/robdobsn/SandTablev6/blob/main/elbowpulley.jpg" alt="Sand Table Elbow Cog" height="250"/>
 <img src="https://github.com/robdobsn/SandTablev6/blob/main/lowerarmbracket.jpg" alt="Sand Table Lower Arm Bracket" height="250"/>
@@ -21,6 +21,14 @@ Make sure that the locking piece causes the bearings to be squeezed together som
 
 The finished elbow joint should look like this:
 ![Sand Table Elbow Mechanism](https://github.com/robdobsn/SandTablev6/blob/main/upperarmmechanism-edited.jpg)
+
+# Assembly - Shoulder Joint
+First, add the large shoulder cog:
+[pic]
+
+The shoulder cog should have both a bearing AND a magnet fitted into the bottom. The magnet should fit into a small rectangular gap in the inside of the cog. It is designed to be pushed in from the inside, and it should not drop out of the bottom of the cog when it is flipped upside down.
+
+The magnets used are 5x5x1.2mm Neodymium magnets, which can be purchased [here](https://www.first4magnets.com/rectangular-c35/5-x-5-x-1-2mm-thick-n50-neodymium-magnet-0-4kg-pull-gold-plated-p3560#ps_0_3666|ps_1_2232) from first4magnets.com. The magnet strength is 
 
 # Attaching the Motors to the Frame
 The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces to each of the two larger ones as shown below:
