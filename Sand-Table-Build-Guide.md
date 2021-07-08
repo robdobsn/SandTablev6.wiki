@@ -66,9 +66,6 @@ Then, fix the two sections together by first adding the lower drive pulley, and 
 ![Sand Table Frame with Arms Fixed](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrameWithArmsFixed-Edited.png)
 Both pieces have ridged interior holes to slot into the ridges on the bottom section of the lower arm. The holes on the locking piece should fit with the hole through the lower arm, and a bolt (M2, 25mm) should be put through this to secure the parts.
 
-# Attaching the Belts
-
-
 # Fixing Mechanical Section to the Base
 
 # Building Sand Compartment
