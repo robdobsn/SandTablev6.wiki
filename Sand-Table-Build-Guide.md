@@ -4,10 +4,11 @@
 # Assembly - Elbow Joint
 Assembly begins with the lower arm. Place the upper arm through the hole in the lower arm:
 
-Then, adding to the lower arm, sandwich the elbow cog between the lower arm and the lower arm bracket:
+![Sand Table Arms Combined](https://github.com/robdobsn/SandTablev6/blob/main/combinedarms.jpg)
+
+Then, adding the elbow cog and the lower arm bracket to the elbow joint:
 
 <img src="https://github.com/robdobsn/SandTablev6/blob/main/elbowpulley.jpg" alt="Sand Table Elbow Cog" height="250"/>
-<img src="https://github.com/robdobsn/SandTablev6/blob/main/lowerarm.jpg" alt="Sand Table Lower Arm" height="250"/>
 <img src="https://github.com/robdobsn/SandTablev6/blob/main/lowerarmbracket.jpg" alt="Sand Table Lower Arm Bracket" height="250"/>
 
 A 5mm spacer will probably be required between the elbow cog and the lower arm bracket, so the cog doesn't fall down and touch the bracket which could cause issues with the belt movement later on.
