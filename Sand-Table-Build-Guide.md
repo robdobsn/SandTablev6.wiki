@@ -13,7 +13,7 @@ Then, add the elbow cog and the lower arm bracket to the elbow joint:
 
 A 5mm spacer will probably be required between the elbow cog and the lower arm bracket, so the cog doesn't fall down and touch the bracket which could cause issues with the belt movement later on.
 
-15x21x4mm bearings should be placed in spaces in the top of the lower arm, and the bottom of the lower arm bracket. Secure the lower arm bracket to the lower arm using 2x 25mm M3 bolts, and secure with nuts.
+15x21x4mm bearings should be placed in spaces in the top of the lower arm, and the bottom of the upper arm bracket. Secure the lower arm bracket to the lower arm using 2x 25mm M3 bolts, and secure with nuts.
 
 Add the lower arm locking piece to secure the upper arm mechanism in place. To do this I used an M1.8 25mm cap head bolt and M1.8 nut. Thread-lock shouldn’t be needed and it is best to leave loose for now in any case as adjustment may be necessary.
 
