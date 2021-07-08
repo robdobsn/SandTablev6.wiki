@@ -15,9 +15,9 @@ A 5mm spacer will probably be required between the elbow cog and the lower arm b
 
 15x21x4mm bearings should be placed in spaces in the top of the lower arm, and the bottom of the upper arm bracket. Secure the lower arm bracket to the lower arm using 2x 25mm M3 bolts, and secure with nuts.
 
-Add the lower arm locking piece to secure the upper arm mechanism in place. To do this I used an M1.8 25mm cap head bolt and M1.8 nut. Thread-lock shouldn’t be needed and it is best to leave loose for now in any case as adjustment may be necessary.
+Add the upper arm locking piece to secure the upper arm mechanism in place. To do this I used an M1.8 25mm cap head bolt and M1.8 nut. Thread-lock shouldn’t be needed and it is best to leave loose for now in any case as adjustment may be necessary.
 
-Make sure that the locking piece causes the bearings to be squeezed together somewhat. If this isn’t the case it may be necessary to add some packing to the locking piece to ensure that the whole elbow joint is reasonably tight and that the lower arm can move freely but without any side-to-side sloppiness in the joint.
+Make sure that the locking piece causes the bearings to be squeezed together somewhat. If this isn’t the case it may be necessary to add some packing to the locking piece to ensure that the whole elbow joint is reasonably tight and that the arms can move freely but without any side-to-side sloppiness in the joint.
 
 The finished elbow joint should look like this:
 ![Sand Table Elbow Mechanism](https://github.com/robdobsn/SandTablev6/blob/main/upperarmmechanism-edited.jpg)
