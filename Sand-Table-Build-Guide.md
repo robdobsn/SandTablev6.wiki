@@ -67,7 +67,13 @@ Then, fix the two sections together by first adding the lower drive pulley, and 
 Both pieces have ridged interior holes to slot into the ridges on the bottom section of the lower arm. The holes on the locking piece should fit with the hole through the lower arm, and a bolt (M2, 25mm) should be put through this to secure the parts.
 
 # Fixing Mechanical Section to the Base
-The base that I've designed for the table is just a laser-cut square piece of acrylic, with holes for attaching the mechanical section, the main board and the stands for supporting the sand platform. If youdon't have access to a laser cutter, you could use any material for the base, as long as the mechanical section is fixed strongly to the centre and won't shift around, and the sand section is supported enough that the ball bearing can move accurately on top.
+[pic]
+The base that I've designed for the table is just a laser-cut square piece of acrylic, with holes for attaching the mechanical section, the main board and the stands for supporting the sand platform. If you don't have access to a laser cutter, you could use any material for the base, as long as the mechanical section is fixed strongly to the centre and won't shift around, and the sand section is supported enough that the ball bearing can move accurately on top.
+
+To support the sand compartment, I've used four hollow rods that I've tapped the inside of so that they can be fixed securely with bolts. This approach is very strong but a lot of effort, and other supports would probably work just as well such as lengths of threaded rod, or even just laser-cut supports fixed into the base. The supports need to be distanced so that the mechanical arm can move in a full circle at its full extension without hitting anything.
+
+The height of the supports also needs to be calcukated to allow the magnet on top of the robot arm to pull the ball bearing on top of the sand compartment enough to drag it through the sand and make a pattern. To do this I made the supports 120mm high, and then added spacers to the bottom of the mechanical section to position the top of the magnet at 119mm high. This took about 25mm of spacing below the mechanical section:
+[pic]
 
 # Building Sand Compartment
 
