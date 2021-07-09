@@ -37,7 +37,7 @@ Below the cog, add the thin pulley spacer. This is to stop the long pulley and t
 Finally, add one of the smaller 158mm belts to the bottom of the shoulder cog.
 
 The completed mechanism should look like this:
-[pic]
+![Sand Table Full Mechanism](https://github.com/robdobsn/SandTablev6/blob/main/fullmechanism.jpg)
 
 # Attaching the Motors to the Frame
 The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces to each of the two larger ones as shown below:
