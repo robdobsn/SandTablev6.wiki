@@ -67,6 +67,7 @@ Then, fix the two sections together by first adding the lower drive pulley, and 
 Both pieces have ridged interior holes to slot into the ridges on the bottom section of the lower arm. The holes on the locking piece should fit with the hole through the lower arm, and a bolt (M2, 25mm) should be put through this to secure the parts.
 
 # Fixing Mechanical Section to the Base
+The base that I've designed for the table is just a laser-cut square piece of acrylic, with holes for attaching the mechanical section, the main board and the stands for supporting the sand platform. If youdon't have access to a laser cutter, you could use any material for the base, as long as the mechanical section is fixed strongly to the centre and won't shift around, and the sand section is supported enough that the ball bearing can move accurately on top.
 
 # Building Sand Compartment
 
