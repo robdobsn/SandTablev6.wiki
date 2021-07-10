@@ -44,12 +44,12 @@ The frame of the robot is created using 5mm acrylic. Bolt the two smaller pieces
 ![Sand Table Frame](https://github.com/robdobsn/SandTablev6/blob/main/SandTableFrame.PNG)
 The T-shaped magnetic sensor board, shown by the red shape, should also be attached on the same side as the smaller frame piece. Ensure that the magnetic sensor on the back of the board fits through the square hole in the large board, otherwise the sandbot may not sense its position effectively. Note that both all the frame sections are identical, so it doesn't matter which side you attach the smaller piece to - but when assembling both the smaller pieces should be on the inside of the mechanism.
 
-Each of the larger pieces needs to have the mounting holes countersunk initially - I used 12mm M3 bolts for this. Some thread-lock might be used on these nuts if the construction is to be permanent.
+Each of the larger pieces needs to have the mounting holes countersunk initially, and then I used 12mm M3 bolts to fix them together. Some thread-lock might be used on these nuts if the construction is to be permanent.
 
 The frame pieces can be 3D-printed but they need to be quite structurally strong to hold the motors so I would suggest getting them laser-cut if you can. Both .dxf files for laser cutting and 3D-printing files are available.
 [2d pic of frame]
 
-The motors should be attached to the frame with one facing upwards and one facing down. In order to attach them, I took 2 of the bolts out of each motor housing and replaced them with longer ones, that fit through the motor, motor spacing, and acrylic piece. I found that 60mm M3 bolts worked best for this. 
+The motors should be attached to the frame with one facing upwards and one facing down. In order to attach them, I took 2 of the bolts out of each motor housing and replaced them with longer ones, that fit through the motor, motor spacing, and both acrylic pieces. I found that 60mm M3 bolts worked best for this. 
 [pics of bolt fastenings]
 
 The motor spacings should be placed on top of the motors so that they are both the same height when attached to the frame:
